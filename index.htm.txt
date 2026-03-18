@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>   
+        <head>
+		<title> Webpage Projec </title>
+
+	<style>		
+		body { 
+			background-color: blue;
+		   }
+	<style>
+
+	</head>
+
+	   <body>
+		<h1 style= "background-color: green;" > Galaxies </h1>
+		<img src = "c:/">		<p> Milkey Way Galaxy...</p>	
+	   </body>
+	
+		
+</html>

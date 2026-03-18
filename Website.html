@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tana's SME</title>
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|Lora:400,700&display=swap" rel="stylesheet">
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			font-family: 'Lora', serif;
+			background: linear-gradient(135deg, #6563e0 0%, #fafafa 100%);
+			min-height: 100vh;
+			color: #030e0d;
+		}
+		header {
+			background: rgba(255,255,255,0.85);
+			box-shadow: 0 4px 20px rgba(7, 245, 233, 0.836);
+			padding: 2rem 0;
+			text-align: center;
+			border-radius: 0 0 40px 40px;
+		}
+		header h1 {
+			font-family: 'Montserrat', sans-serif;
+			font-size: 3rem;
+			margin: 0;
+			letter-spacing: 2px;
+			color: #3011b9;
+			text-shadow: 0 2px 8px #69ddf1;
+		}
+		.container {
+			max-width: 900px;
+			margin: 3rem auto;
+			background: rgba(255,255,255,0.95);
+			border-radius: 24px;
+			box-shadow: 0 8px 32px rgba(56, 142, 60, 0.15);
+			padding: 2rem 2.5rem;
+		}
+		.nature-gallery {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+			gap: 1.5rem;
+			margin: 2rem 0;
+		}
+		.nature-gallery img {
+			width: 100%;
+			height: 180px;
+			object-fit: cover;
+			border-radius: 16px;
+			box-shadow: 0 2px 12px rgba(56, 142, 60, 0.12);
+			transition: transform 0.3s, box-shadow 0.3s;
+		}
+		.nature-gallery img:hover {
+			transform: scale(1.05);
+			box-shadow: 0 6px 24px rgba(56, 142, 60, 0.25);
+		}
+		.quote {
+			font-size: 1.5rem;
+			font-style: italic;
+			color: #388e3c;
+			text-align: center;
+			margin: 2rem 0;
+			padding: 1rem;
+			background: linear-gradient(90deg, #a8e063 0%, #56ab2f 100%);
+			border-radius: 12px;
+			box-shadow: 0 2px 8px rgba(56, 142, 60, 0.10);
+		}
+		@media (max-width: 600px) {
+			.container {
+				padding: 1rem;
+			}
+			header h1 {
+				font-size: 2rem;
+			}
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>Tana's SME</h1>
+		<p>Tana's Small Business</p>
+	</header>
+	<div class="container">
+		<div class="quote">
+			"Big things often have small beginnings"."<br>
+			<span style="font-size:1rem; color:#2d3a2a;">– Sir Francis Drake</span>
+		</div>
+		<h2>Gallery</h2>
+		<div class="nature-gallery">
+			<img src="C:\Users\260183\Documents\Webpage\img.webp" alt="Baked Goods">
+			<img src="C:\Users\260183\Documents\Webpage\img/" alt="Chocolate Bouquets">
+			<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Hair Accessories">
+			<img src="https://images.unsplash.com/photo-1444065381814-865dc9f9e736?auto=format&fit=crop&w=800&q=80" alt="Beauty Products">
+		</div>
+		<h2>Our Services</h2>
+		<p>
+			We offfer baked goods, Chocolate Bouquets, Hair Accessories & Beauty Products.
+		</p>
+	</div>
+</body>
+</html>
+
+
